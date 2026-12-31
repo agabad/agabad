@@ -1,16 +1,23 @@
-## Hi there 👋
+# \[Andres G. Abad\]
 
-<!--
-**agabad/agabad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Working at the intersection of **Advanced Analytics**, **AI**, and **Operations Research** to support practical, data-driven decision-making in retail, mass consumption, and supply chain management.
 
-Here are some ideas to get you started:
+### Current Work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Role | Focus | 
+| ----- | ----- | 
+| **INARI Research Lab** | Co-founder and Director, collaborating with researchers on AI, computer vision, and machine learning applications. | 
+| **Academia** | Associate Professor teaching analytics, data science, and operations research at undergraduate and graduate levels. | 
+| **Consulting** | 12+ years advising retail organizations on pricing, demand forecasting, and operational analytics. | 
+
+### Background
+
+* **PhD in Industrial and Operations Engineering** — University of Michigan, Ann Arbor
+
+* **Statistics** — ESPOL University
+
+### Areas of Interest
+
+`Pricing Optimization` · `Demand Forecasting` · `Market-Basket Analysis` · `Computer Vision` · `Machine Learning` · `Operations Research`
+
+[**LinkedIn**](https://www.linkedin.com/in/agabad5/) · [**INARI Research Lab (LinkedIn)**](https://www.linkedin.com/company/inari-ai-lab/)
