@@ -1,4 +1,4 @@
-# \[Andres G. Abad\]
+# Andres G. Abad
 
 > Working at the intersection of **Advanced Analytics**, **AI**, and **Operations Research** to support practical, data-driven decision-making in retail, mass consumption, and supply chain management.
 
